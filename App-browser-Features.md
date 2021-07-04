@@ -1,0 +1,60 @@
+This page describes features of the app browser (aka custom Firefox installation that runs PWAs).
+
+## Using Web Apps
+
+Once you launch a PWA (for example, from the system start/app menu), it will automatically open in the app browser. You don't have to do anything special.
+
+When you navigate to the website that is outside of the PWA scope, the disabled address bar with the URL will be displayed. You can also customize this (see below for configuration options)
+
+## Using Standard Firefox Features
+
+Most built-in standard Firefox features can still be accessed, including support for addons. The main difference is that the main Firefox menu button has been moved to the titlebar (and obviously that tabs and address bar are hidden). Features that require entering URL directly (such as `about:config`) can also be used by manually navigating to the URL (see below for URL input).
+
+Addons can be installed from the built-in Firefox addon manager (which can be accessed with a keyboard shortcut or from the Firefox menu) or by manually navigating to the Addon Store URL (see below for URL input).
+
+## Navigating to Arbitrary URLs
+
+You can open a basic URL input popup by pressing `F6`. You can navigate to any URL, including built-in ones such as `about:config`. However, it doesn't provide any auto-completion or search functionality. This feature will probably not be added.
+
+## Additional Toolbar Widgets
+
+The project provides some additional toolbar widgets that can be used for various additional functionalities or provide an alternative to existing, now hidden widgets. Some of them are enabled by default, while you can enable others from the Firefox customize page.
+
+* **Site Information**: Enabled by default, cannot be disabled. Provides site information that would otherwise be displayed in the address bar.
+* **Site Permissions**: Enabled by default, cannot be disabled. Provides a list of permissions granted to the site that would otherwise be displayed in the address bar.
+* **Site Notifications**: Enabled by default, cannot be disabled. Provides access to popups by sites requesting additional permissions.
+* **Tracking Protection**: Enabled by default. Provides access to tracking protection popup that would otherwise be accessible in the address bar.
+* **Toggle Sound**: Enabled by default. Provides support to toggle the page sound that would otherwise be possible from the tab.
+* **Reader View**: Enables or disables the reader view/mode for the current page.
+* **Copy Link**: Copies the current URL to the clipboard.
+* **Share Link**: Shares the current URL using the system sharing functionality.
+* **Send to Device**: Sends the current URL to another device using Firefox Account.
+* **Open in Browser**: Opens the current URL in a default system browser.
+
+## Additional Keyboard Shortcuts
+
+There are currently no additional keyboard shortcuts, but some are planned.
+
+## Configuration
+
+You can configure some behavior using `about:config` preferences. It is planned to make them accessible from the normal settings page in the future.
+
+* `firefoxpwa.linksTarget` - Determines whether `_blank` links target is forced into the current tab or a new window
+  - 0 - Do not change link behaviour (strongly not recommended)
+  - 1 - Force links into the current tab (default)
+  - 2 - Force links into a new window
+
+* `firefoxpwa.displayUrlBar` - Determines whether URL bar is displayed always, when out of scope or never
+  - 0 - Display URL bar when out of scope (default)
+  - 1 - Never display URL bar (strongly not recommended)
+  - 2 - Always display URL bar
+
+* `firefoxpwa.sitesSetThemeColor` - Determines whether the sites can override theme (titlebar) color
+
+  On most systems, it will correctly set the theme color to the color specified in the manifest.
+  However, it may cause problems on some Linux DEs, so you may need to disable it.
+
+* `firefoxpwa.sitesSetBackgroundColor` - Determines whether the sites can override background color
+
+  On most systems, it will correctly set the background color to the color specified in the manifest.
+  However, it may cause problems on some Linux DEs, so you may need to disable it.
