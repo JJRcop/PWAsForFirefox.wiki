@@ -6,16 +6,20 @@
 
 2. **How to install and use this project?**
 
-   TODO
+   Check other pages in this wiki for detailed user instructions. Check the repository itself and the source code for more technical documentation.
 
 3. **How to use this project with an alternative Firefox version (for example, LibreWolf)?**
 
-   TODO
+   Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/6#issuecomment-873410638).
 
 4. **How to install addons inside PWA profile?**
 
-   TODO
+   You can open the built-in addon manager using a standard keyboard shortcut or app menu, or pressing `F6` and entering `addons.mozilla.org`.
 
 5. **Why can't I install the website I want?**
 
-   TODO
+   First, check if the website is a valid PWA. You can press `F12` to open developer tools, then go to the `Application` tab and check in the `Manifest` section if the website has a correct manifest. If it does not, you currently cannot install it. Support for installing non-PWA websites is planned for the future.
+
+   If the website has a valid manifest, but no page action appears, first try refreshing the page a few times. If it still doesn't work, report an issue. You can also try installing it using [the command-line program](https://github.com/filips123/FirefoxPWA/tree/main/native#site-management).
+
+   If the page action appears, but there is a problem while installing the PWA, check [[the log files|Troubleshooting]] and report an issue. You can also try installing it using [the command-line program](https://github.com/filips123/FirefoxPWA/tree/main/native#site-management).
