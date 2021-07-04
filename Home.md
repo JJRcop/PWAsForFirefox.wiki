@@ -1,1 +1,18 @@
-Welcome to the FirefoxPWA wiki!
+![Logo](images/logo.svg)
+
+Welcome to the FirefoxPWA wiki! It contains installation, setup and usage guides for the FirefoxPWA project. For detailed technical documentation, check the repository itself and the source code.
+
+## Resources
+
+- [[Introduction]]
+- [[How It Works]]
+- [[Frequently Asked Questions]]
+- [[Troubleshooting]]
+
+## Usage
+
+- [[Installing]]
+- [[Updating]]
+- [[Extension Features]]
+- [[Command-line Features]]
+- [[App-browser Features]]
