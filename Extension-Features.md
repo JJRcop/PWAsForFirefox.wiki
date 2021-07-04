@@ -1,0 +1,1 @@
+Extension features and usage are currently described in the [extension README file](https://github.com/filips123/FirefoxPWA/tree/main/extension#usage).
