@@ -12,7 +12,7 @@
 
    Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/17#issuecomment-874002171).
 
-3. **How to install the browser runtime to a different location (for example, to `~/.local/share`)?**
+3. **How to install the browser runtime to a different location (for example, `~/.local/share`)?**
 
    Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/24#issuecomment-875552718).
 
@@ -26,8 +26,10 @@
 
 6. **Why can't I install the website I want?**
 
-   First, check if the website is a valid PWA. You can press `F12` to open developer tools, then go to the `Application` tab and check in the `Manifest` section if the website has a correct manifest. If it does not, you currently cannot install it. Support for installing non-PWA websites is planned for the future.
+   If you are building a development extension build yourself, the auto-reloading feature may prevent the extension from running on certain websites. To be able to install such websites, you either need to build a production build or use a pre-built extension.
 
-   If the website has a valid manifest, but no page action appears, first try refreshing the page a few times. If it still doesn't work, report an issue. You can also try installing it using [the command-line program](https://github.com/filips123/FirefoxPWA/tree/main/native#site-management).
+   [Some Mozilla websites](https://developer.mozilla.org/en-US/docs/Mozilla/Add-ons/WebExtensions/Content_scripts) block extension content scripts for security reasons. You cannot install that sites, and this cannot be fixed. You may be able to install them manually using the command-line program.
 
-   If the page action appears, but there is a problem while installing the PWA, check [[the log files|Troubleshooting]] and report an issue. You can also try installing it using [the command-line program](https://github.com/filips123/FirefoxPWA/tree/main/native#site-management).
+   If the website is not a valid PWA, the page (address bar) action will not appear. However, you can install such websites from the main extension/browser action (the same place where all installed PWAs are listed). This way of installing sites does not require PWA manifest, so it should work with basically any website.
+
+   If there is a problem while installing the website, try refreshing and installing it again. If it still doesn't work, check [[the troubleshooting steps|Troubleshooting]] and report an issue. You can also try installing it using [the command-line program](https://github.com/filips123/FirefoxPWA/tree/main/native#site-management).
