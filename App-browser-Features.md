@@ -37,7 +37,7 @@ There are currently no additional keyboard shortcuts, but some are planned.
 
 ## Configuration
 
-You can configure some behavior using `about:config` preferences. It is planned to make them accessible from the normal settings page in the future.
+You can configure some behavior using `about:config` preferences. Most of the preferences can also be accessed directly from the browser settings, in the "Progressive Web Apps" section.
 
 * `firefoxpwa.linksTarget` - Determines whether `_blank` links target is forced into the current tab or a new window
   - 0 - Do not change link behaviour (strongly not recommended)
@@ -56,5 +56,16 @@ You can configure some behavior using `about:config` preferences. It is planned 
 
 * `firefoxpwa.sitesSetBackgroundColor` - Determines whether the sites can override background color
 
-  On most systems, it will correctly set the background color to the color specified in the manifest.
-  However, it may cause problems on some Linux DEs, so you may need to disable it.
+  On most websites, it will correctly set the background color to the color specified in the manifest.
+  However, it may cause problems on some websites, so you may need to disable it.
+
+* `firefoxpwa.openOutOfScopeInDefaultBrowser` - Determines whether out of scope URLs should be opened in a default browser
+
+  Enabling this option will automatically close the PWA window and open any out-of-scope URLs in a default browser.
+  This may cause problems with some websites, so it is not recommended to turn it on unless you know what you are doing.
+  You can also add a comma-separated list of domains where you don't want this behavior to `firefoxpwa.allowedDomains`.
+
+* `firefoxpwa.enableTabsMode` - Determines whether the tabs mode is enabled
+
+  Enabling this option will cause the app browser to display tabs, similar to the normal browser, but without a URL bar.
+  It will also re-enable new tab keyboard shortcuts and menu items, and replace the new tab page with a PWA start URL.
