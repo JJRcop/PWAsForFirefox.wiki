@@ -12,6 +12,10 @@
 
    Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/17#issuecomment-874002171).
 
+3. **How to install the browser runtime to a different location (for example, to `~/.local/share`)?**
+
+   Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/24#issuecomment-875552718).
+
 4. **How to use this project with an alternative Firefox version (for example, LibreWolf)?**
 
    Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/6#issuecomment-873410638).
