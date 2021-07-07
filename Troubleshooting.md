@@ -1,3 +1,5 @@
+If the site installation fails because of a manifest-related error, you can try disabling the use of manifest for determining app properties and installing the site again. If this fixes the issue, it is very likely (but not nececary) a problem  with the site and I cannot fix it. If the issue remains, read below.
+
 If you encounter any problems while using the extensions, here are some steps that can help you troubleshoot and debug the problem. Please save any debug info or logs and provide them when reporting an issue.
 
 1. Make sure the extension and the native program are using the same, prefferably latest, version.
