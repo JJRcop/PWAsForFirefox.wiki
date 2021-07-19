@@ -10,5 +10,5 @@
 - [[Installing]]
 - [[Updating]]
 - [[Extension Features]]
-- [[Command-line Features]]
-- [[App-browser Features]]
+- [[Command Line Features]]
+- [[App Browser Features]]
