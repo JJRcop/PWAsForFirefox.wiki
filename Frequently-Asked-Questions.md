@@ -10,13 +10,15 @@
 
 3. **How to install this project to a different location (for example, `/usr/local`)?**
 
-   Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/17#issuecomment-874002171).
+   You can customize install locations for most directories using build-time environment variables. However, this will only change where the program expects the files to be, and you will need to manually copy the files to the correct locations. You will also need to manually edit [the native app manifest](https://github.com/filips123/FirefoxPWA/blob/8d8adb87ddbc078a56d17ba08fd46f90acf0215e/native/manifests/linux.json#L4) with the correct path to the connector.
 
-3. **How to install the browser runtime to a different location (for example, `~/.local/share`)?**
+   Descriptions of each directory, their default locations, and a list of environment variables to change them are available [in the source code](https://github.com/filips123/FirefoxPWA/blob/main/native/src/directories.rs#L23-L68). If you want to specify a location in the home directory, start the environment variable with `~/`, so it will be expanded to the user home directory at the run-time.
 
-   Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/24#issuecomment-875552718).
+4. **How to install the browser runtime to a different location (for example, `/usr/local/share/firefoxpwa/runtime`)?**
 
-4. **How to use this project with an alternative Firefox version (for example, LibreWolf)?**
+   If you want to change the locations of all directories, see the above question. Otherwise, you will need to manually edit [the source code](https://github.com/filips123/FirefoxPWA/blob/main/native/src/components/runtime.rs#L70-L73).
+
+5. **How to use this project with an alternative Firefox version (for example, LibreWolf)?**
 
    Steps for LibreWolf, similar for other Firefox versions:
    1. Download portable LibreWolf for your system. For Windows, portable ZIP version, and for Linux, portable `.tar.bz2`.
@@ -28,11 +30,11 @@
    - Linux: `$XDG_DATA_HOME/firefoxpwa/runtime/` or `$HOME/.local/share/firefoxpwa/runtime/`
    - macOS: `$HOME/Library/Application Support/firefoxpwa/runtime/`
 
-5. **How to install addons inside PWA profile?**
+6. **How to install addons inside PWA profile?**
 
    You can open the built-in addon manager using a standard keyboard shortcut or app menu, or pressing `F6` and entering `addons.mozilla.org`.
 
-6. **Why can't I install the website I want?**
+7. **Why can't I install the website I want?**
 
    If you are building a development extension build yourself, the auto-reloading feature may prevent the extension from running on certain websites. To be able to install such websites, you either need to build a production build or use a pre-built extension.
 
