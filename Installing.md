@@ -2,12 +2,6 @@ The recommended way to install the FirefoxPWA project is by downloading the exte
 
 ---
 
-**Packages:**
-
-* Arch User Repository: [`firefox-pwa`](https://aur.archlinux.org/packages/firefox-pwa/) (unofficial)
-
----
-
 1. Make sure you are using the latest Firefox version (or the latest Firefox ESR version). This extension will probably also work with older versions, however, only the latest is *officially* supported/targeted.
 2. Download the latest version of the extension from the [Firefox Addon Store](https://addons.mozilla.org/firefox/addon/firefoxpwa/).
 3. Once the extension is installed, a new page with setup instructions should automatically open. If it does not, click on the extension widget.
