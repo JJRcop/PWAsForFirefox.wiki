@@ -18,7 +18,15 @@
 
 4. **How to use this project with an alternative Firefox version (for example, LibreWolf)?**
 
-   Follow the instructions from [this issue](https://github.com/filips123/FirefoxPWA/issues/6#issuecomment-873410638).
+   Steps for LibreWolf, similar for other Firefox versions:
+   1. Download portable LibreWolf for your system. For Windows, portable ZIP version, and for Linux, portable `.tar.bz2`.
+   2. Replace existing Firefox installation made by FirefoxPWA with LibreWolf.
+   3. Symlink `firefox.exe`/`firefox` with `librewolf.exe`/`librewolf-bin`.
+
+   Firefox installation locations:
+   - Windows: `%APPDATA%\FirefoxPWA\runtime\`
+   - Linux: `$XDG_DATA_HOME/firefoxpwa/runtime/` or `$HOME/.local/share/firefoxpwa/runtime/`
+   - macOS: `$HOME/Library/Application Support/firefoxpwa/runtime/`
 
 5. **How to install addons inside PWA profile?**
 
