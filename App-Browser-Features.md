@@ -69,3 +69,9 @@ You can configure some behavior using `about:config` preferences. Most of the pr
 
   Enabling this option will cause the app browser to display tabs, similar to the normal browser, but without a URL bar.
   It will also re-enable new tab keyboard shortcuts and menu items, and replace the new tab page with a PWA start URL.
+
+* `firefoxpwa.enableHidingIconBar` - Determines whether hiding icon bar is allowed and option is displayed in the customize page
+
+  This does **not** hide the tabs/icon bar on its own. It only adds an entry to the "toolbars" menu in the Firefox customize page that allows you to hide the icon bar.
+  This is only meant for advanced users with a tiling window manager, and can be unstable and may cause some problems. When the icon bar is hidden, you will not be able to access Firefox icons and menus. To permanently enable it again, go to the customize page and then *uncheck and check again* icon bar entry in the menu.
+  The icon bar can be temporarily displayed using the `Ctrl`+`Alt` keyboard shortcut.
