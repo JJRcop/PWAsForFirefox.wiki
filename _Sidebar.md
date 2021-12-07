@@ -2,7 +2,7 @@
 
 - [[Introduction]]
 - [[How It Works]]
-- [Current Limitations](https://github.com/filips123/FirefoxPWA#current-limitations)
+- [Current Limitations](https://github.com/filips123/PWAsForFirefox#current-limitations)
 - [[Frequently Asked Questions]]
 - [[Troubleshooting]]
 

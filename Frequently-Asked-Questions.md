@@ -10,19 +10,19 @@
 
 3. **How to install this project to a different location (for example, `/usr/local`)?**
 
-   You can customize install locations for most directories using build-time environment variables. However, this will only change where the program expects the files to be, and you will need to manually copy the files to the correct locations. You will also need to manually edit [the native app manifest](https://github.com/filips123/FirefoxPWA/blob/8d8adb87ddbc078a56d17ba08fd46f90acf0215e/native/manifests/linux.json#L4) with the correct path to the connector.
+   You can customize install locations for most directories using build-time environment variables. However, this will only change where the program expects the files to be, and you will need to manually copy the files to the correct locations. You will also need to manually edit [the native app manifest](https://github.com/filips123/PWAsForFirefox/blob/main/native/manifests/linux.json#L4) with the correct path to the connector.
 
-   Descriptions of each directory, their default locations, and a list of environment variables to change them are available [in the source code](https://github.com/filips123/FirefoxPWA/blob/main/native/src/directories.rs#L23-L68). If you want to specify a location in the home directory, start the environment variable with `~/`, so it will be expanded to the user home directory at the run-time.
+   Descriptions of each directory, their default locations, and a list of environment variables to change them are available [in the source code](https://github.com/filips123/PWAsForFirefox/blob/main/native/src/directories.rs#L23-L68). If you want to specify a location in the home directory, start the environment variable with `~/`, so it will be expanded to the user home directory at the run-time.
 
 4. **How to install the browser runtime to a different location (for example, `/usr/local/share/firefoxpwa/runtime`)?**
 
-   If you want to change the locations of all directories, see the above question. Otherwise, you will need to manually edit [the source code](https://github.com/filips123/FirefoxPWA/blob/main/native/src/components/runtime.rs#L70-L73).
+   If you want to change the locations of all directories, see the above question. Otherwise, you will need to manually edit [the source code](https://github.com/filips123/PWAsForFirefox/blob/main/native/src/components/runtime.rs#L70-L73).
 
 5. **How to use this project with an alternative Firefox version (for example, LibreWolf)?**
 
    Steps for LibreWolf, similar for other Firefox versions:
    1. Download portable LibreWolf for your system. For Windows, portable ZIP version, and for Linux, portable `.tar.bz2`.
-   2. Replace existing Firefox installation made by FirefoxPWA with LibreWolf.
+   2. Replace existing Firefox installation made by PWAsForFirefox with LibreWolf.
    3. Symlink `firefox.exe`/`firefox` with `librewolf.exe`/`librewolf-bin`.
 
    Firefox installation locations:
@@ -42,4 +42,4 @@
 
    If the website is not a valid PWA, the page (address bar) action will not appear. However, you can install such websites from the main extension/browser action (the same place where all installed PWAs are listed). This way of installing sites does not require PWA manifest, so it should work with basically any website.
 
-   If there is a problem while installing the website, try refreshing and installing it again. If it still doesn't work, check [[the troubleshooting steps|Troubleshooting]] and report an issue. You can also try installing it using [the command-line program](https://github.com/filips123/FirefoxPWA/tree/main/native#site-management).
+   If there is a problem while installing the website, try refreshing and installing it again. If it still doesn't work, check [[the troubleshooting steps|Troubleshooting]] and report an issue. You can also try installing it using [the command-line program](https://github.com/filips123/PWAsForFirefox/tree/main/native#site-management).
