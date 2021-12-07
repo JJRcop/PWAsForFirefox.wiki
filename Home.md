@@ -1,4 +1,4 @@
-![Logo](images/logo.svg)
+![Logo](images/banner.svg)
 
 Welcome to the FirefoxPWA wiki! It contains installation, setup and usage guides for the FirefoxPWA project. For detailed technical documentation, check the repository itself, and the source code.
 
