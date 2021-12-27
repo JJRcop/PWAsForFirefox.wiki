@@ -33,20 +33,22 @@ The project provides some additional toolbar widgets that can be used for variou
 
 ## Additional Keyboard Shortcuts
 
-There are currently no additional keyboard shortcuts, but some are planned.
+* `Ctrl+Snift+N`: Opens a new window in a default browser.
+* `Ctrl+Alt`: Toggles tabs/icon bar (if enabled, see below).
 
 ## Configuration
 
 You can configure some behavior using `about:config` preferences. Most of the preferences can also be accessed directly from the browser settings, in the "Progressive Web Apps" section.
 
 * `firefoxpwa.linksTarget` - Determines whether `_blank` links target is forced into the current tab or a new window
-  - 0 - Do not change link behaviour (strongly not recommended)
+  - 0 - Do not change link behaviour (not recommended)
   - 1 - Force links into the current tab (default)
   - 2 - Force links into a new window
+  - 3 - Force links into a new tab
 
 * `firefoxpwa.displayUrlBar` - Determines whether URL bar is displayed always, when out of scope or never
   - 0 - Display URL bar when out of scope (default)
-  - 1 - Never display URL bar (strongly not recommended)
+  - 1 - Never display URL bar
   - 2 - Always display URL bar
 
 * `firefoxpwa.sitesSetThemeColor` - Determines whether the sites can override theme (titlebar) color
@@ -74,4 +76,4 @@ You can configure some behavior using `about:config` preferences. Most of the pr
 
   This does **not** hide the tabs/icon bar on its own. It only adds an entry to the "toolbars" menu in the Firefox customize page that allows you to hide the icon bar.
   This is only meant for advanced users with a tiling window manager, and can be unstable and may cause some problems. When the icon bar is hidden, you will not be able to access Firefox icons and menus. To permanently enable it again, go to the customize page and then *uncheck and check again* icon bar entry in the menu.
-  The icon bar can be temporarily displayed using the `Ctrl`+`Alt` keyboard shortcut.
+  The icon bar can be temporarily displayed using the `Ctrl+Alt` keyboard shortcut.
