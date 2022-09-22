@@ -38,7 +38,7 @@ The project provides some additional toolbar widgets that can be used for variou
 
 ## Configuration
 
-You can configure some behavior using `about:config` preferences. Most of the preferences can also be accessed directly from the browser settings, in the "Progressive Web Apps" section.
+You can configure some behavior using `about:config` preferences. Most of the preferences can also be accessed directly from the browser settings, in the "Progressive Web Apps" section. You may need to restart open web apps to apply these settings.
 
 * `firefoxpwa.linksTarget` - Determines whether `_blank` links target is forced into the current tab or a new window
   - 0 - Do not change link behaviour (not recommended)
